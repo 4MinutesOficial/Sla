@@ -1,0 +1,15 @@
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+
+:root {
+  --main-color: #c9a227;
+  --hover-color: #e0b92e;
+  --active-color: #a3831f;
+
+  --background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba");
+  --background-blur: 8px;
+  --background-brightness: 0.6;
+
+  --background-primary: #0f1115;
+  --background-secondary: #16181d;
+  --background-tertiary: #1c1f26;
+}
